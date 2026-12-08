@@ -10,9 +10,9 @@ image: /assets/images/intro-portrait.jpg
 
 <div class="intro-panel" markdown="1">
 <div class="intro-copy" markdown="1">
-I am a Ph.D. candidate in Atmospheric Science at Tsinghua University, working with [Prof. Jonathon S. Wright](https://jonathonwright.github.io/). I study how atmospheric waves organize weather and climate, tracing how they grow, travel, and couple with convection and the surface to shape rainfall and climate variability.
+I am a Ph.D. candidate in Atmospheric Science at Tsinghua University, working with [Prof. Jonathon S. Wright](https://jonathonwright.github.io/). I study **how atmospheric waves organize weather and climate** -- tracing how they grow, travel, and couple with convection and the surface to shape rainfall patterns and climate variability.
 
-Because waves, storms, and the surface feedback on one another in strongly nonlinear ways, these interactions remain tricky to capture in theory and stubbornly difficult to represent in models--even though they matter deeply for extremes and future projections. I bring together observations, dynamical theory, numerical models, and AI-based tools to untangle these physical mechanisms and understand what they mean for weather and climate predictability.
+Because waves, storms, and the surface feed back on one another nonlinearly, these interactions remain challenging to capture in theory and continue to drive persistent biases in climate models. To untangle these physical mechanisms and understand their implications for predictability, I combine observational diagnostics, dynamical theory, numerical modeling across scales, and AI-based tools.
 
 Outside academia, I enjoy discovering good food, traveling, and spending quiet time reading or watching films. 🙂
 
