@@ -1,6 +1,6 @@
 title: "Yuanrui Chen"
 seo_title: "Yuanrui Chen | Atmospheric Science Ph.D. Candidate at Tsinghua University"
-description: "Yuanrui Chen, also known as Chen Yuanrui, is a Ph.D. candidate in Atmospheric Science at Tsinghua University studying multiscale convection-circulation interactions and their impacts on climate dynamics, model biases, extreme events, and predictability."
+description: "Yuanrui Chen, also known as Chen Yuanrui, is a Ph.D. candidate in Atmospheric Science at Tsinghua University studying multiscale atmospheric dynamics, atmospheric waves, circulation–convection coupling, stratosphere–troposphere interactions, model biases, and subseasonal-to-seasonal predictability."
 url: "https://yuanruichen.github.io"
 repository: "yuanruichen/yuanruichen.github.io"
 timezone: Asia/Shanghai
@@ -23,4 +23,6 @@ author:
   google_scholar: "https://scholar.google.com/citations?user=teLKOiQAAAAJ&hl=en"
   orcid: "https://orcid.org/0009-0008-7641-4767"
   github: "https://github.com/yuanruichen"
-  cv_pdf:
+  cv_en_pdf:
+  cv_zh_pdf:
+
