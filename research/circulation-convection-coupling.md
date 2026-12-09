@@ -1,17 +1,15 @@
 ---
 layout: default
 title: "Circulation–Convection Coupling"
-description: "Research on tropical wave–convection interactions, MJO–SPCZ propagation, interdecadal SPCZ variability, and convective model biases by Yuanrui Chen."
+description: "Research on tropical wave–convection interactions and convective parameterization biases in the South Pacific Convergence Zone by Yuanrui Chen."
 permalink: /research/circulation-convection-coupling/
 ---
 
-<a class="page-back" href="{{ '/research/' | relative_url }}">← All Research</a>
+<a class="page-back" href="{{ '/research/' | relative_url }}">← Research</a>
 
 # Circulation–Convection Coupling
 
 <p class="publication-theme publication-theme--lead"><em>“The trouble with water is that it exists in multiple phases.”</em></p>
-
-<p class="page-lead">Moist convection and large-scale circulation feed back on each other across timescales—from convectively coupled equatorial waves and the Madden–Julian Oscillation (MJO) to multidecadal shifts in tropical convergence zones—posing a central challenge for climate modeling.</p>
 
 <div class="paper-box paper-spcz" markdown="1">
 <div class="paper-box-image"><figure class="paper-thumb"><img src="/assets/images/publications/spcz-ccew.png" alt="Schematic of SPCZ and convectively coupled equatorial wave feedback"></figure></div>
@@ -39,20 +37,7 @@ permalink: /research/circulation-convection-coupling/
 </div>
 </div>
 
-## Ongoing Research
-
-<div class="project-list">
-  <div class="project-entry">
-    <div class="project-entry__header"><h3>Why the MJO Propagates Along the SPCZ</h3><span class="project-entry__tag">In Progress</span></div>
-    <p>Investigating the moist-dynamical and background-circulation mechanisms that steer and organize Madden–Julian Oscillation (MJO) propagation along the diagonal axis of the South Pacific Convergence Zone.</p>
-  </div>
-  <div class="project-entry">
-    <div class="project-entry__header"><h3>Sources of SPCZ Interdecadal Variability in Single-Forcing Large Ensembles</h3><span class="project-entry__tag">In Progress</span></div>
-    <p>Using Large Ensemble Single Forcing Model Intercomparison Project (LESFMIP) simulations to separate internal climate variability from distinct external forcings driving multidecadal SPCZ changes.</p>
-  </div>
-</div>
-
 <nav class="theme-pager" aria-label="Other research themes">
   <a href="{{ '/research/atmospheric-waves/' | relative_url }}">← Atmospheric Waves</a>
-  <a href="{{ '/research/s2s-predictability/' | relative_url }}">Next: S2S Predictability →</a>
+  <span></span>
 </nav>

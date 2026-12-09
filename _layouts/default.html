@@ -59,11 +59,9 @@
           "Circulation-convection coupling",
           "South Pacific Convergence Zone",
           "Madden-Julian Oscillation",
-          "Stratosphere-troposphere coupling",
-          "Quasi-Biennial Oscillation",
-          "Subseasonal-to-seasonal predictability",
           "Climate variability and extremes",
-          "Climate model biases"
+          "Climate model biases",
+          "Atmospheric predictability"
         ]
       }
     </script>
@@ -88,7 +86,13 @@
       </div>
     </header>
 
-    <main class="page-shell">
+    {% assign show_profile = false %}
+    {% if page.url == '/' or page.show_profile %}
+      {% assign show_profile = true %}
+    {% endif %}
+
+    <main class="page-shell{% unless show_profile %} page-shell--single{% endunless %}">
+      {% if show_profile %}
       <aside class="profile" aria-label="Profile">
         <img class="profile__photo" src="{{ '/assets/images/profile-talk.jpg' | relative_url }}" alt="Yuanrui Chen presenting at a workshop">
         <p class="profile__name">{{ site.author.display_name | default: site.author.name }}</p>
@@ -136,6 +140,7 @@
           {% endif %}
         </ul>
       </aside>
+      {% endif %}
       <article class="content">
         {{ content }}
       </article>

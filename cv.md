@@ -11,14 +11,14 @@ permalink: /cv/
 {%- if site.author.cv_en_pdf or site.author.cv_zh_pdf %}
   <div class="cv-shortcuts__actions">
   {%- if site.author.cv_en_pdf %}
-    <a class="shortcut-btn shortcut-btn--primary" href="{{ site.author.cv_en_pdf | relative_url }}" target="_blank" rel="noopener"><span>Download CV (English · PDF)</span><span class="shortcut-btn__arrow" aria-hidden="true">↗</span></a>
+    <a class="shortcut-btn" href="{{ site.author.cv_en_pdf | relative_url }}" target="_blank" rel="noopener">CV (English · PDF) ↗</a>
   {%- endif %}
   {%- if site.author.cv_zh_pdf %}
-    <a class="shortcut-btn" href="{{ site.author.cv_zh_pdf | relative_url }}" target="_blank" rel="noopener"><span>下载中文简历 (PDF)</span><span class="shortcut-btn__arrow" aria-hidden="true">↗</span></a>
+    <a class="shortcut-btn" href="{{ site.author.cv_zh_pdf | relative_url }}" target="_blank" rel="noopener">中文简历 (PDF) ↗</a>
   {%- endif %}
   </div>
 {%- else %}
-  <p class="cv-bar__note">Full PDF versions (including awards, talks, and service) are available upon request via <a href="mailto:{{ site.author.email }}">email</a>.</p>
+  <p class="cv-bar__note">Full PDF versions are available upon request via <a href="mailto:{{ site.author.email }}">email</a>.</p>
 {%- endif %}
 </div>
 
@@ -42,10 +42,9 @@ permalink: /cv/
   </div>
 </div>
 
-## Quick Index
+## Links
 
 <ul class="cv-quick-list">
-  <li><strong>Research:</strong> Overview of published and ongoing themes on <a href="{{ '/research/' | relative_url }}">Research</a>.</li>
-  <li><strong>Publications:</strong> Full list with direct DOI links on <a href="{{ '/publications/' | relative_url }}">Publications</a> and <a href="{{ site.author.google_scholar }}" target="_blank" rel="noopener">Google Scholar</a>.</li>
-  <li><strong>Open-source Software:</strong> <a href="{{ '/software/' | relative_url }}">MetForge</a> and repositories on <a href="{{ site.author.github }}" target="_blank" rel="noopener">GitHub</a>.</li>
+  <li><a href="{{ '/research/' | relative_url }}">Research</a> · <a href="{{ '/publications/' | relative_url }}">Publications</a> · <a href="{{ '/software/' | relative_url }}">Open-source Software</a></li>
+  <li><a href="{{ site.author.google_scholar }}" target="_blank" rel="noopener">Google Scholar</a> · <a href="{{ site.author.orcid }}" target="_blank" rel="noopener">ORCID</a> · <a href="{{ site.author.github }}" target="_blank" rel="noopener">GitHub</a> · <a href="{{ site.author.researchgate }}" target="_blank" rel="noopener">ResearchGate</a></li>
 </ul>

@@ -5,13 +5,11 @@ description: "Research on midlatitude and Southern Hemisphere atmospheric waves,
 permalink: /research/atmospheric-waves/
 ---
 
-<a class="page-back" href="{{ '/research/' | relative_url }}">← All Research</a>
+<a class="page-back" href="{{ '/research/' | relative_url }}">← Research</a>
 
 # Atmospheric Waves
 
 <p class="publication-theme publication-theme--lead"><em>“Waves are everywhere.”</em></p>
-
-<p class="page-lead">From stationary planetary modes to recurrent synoptic Rossby wave packets, atmospheric waves transport energy and momentum across hemispheres, shaping circulation trends, atmosphere–ocean coupling, and concurrent weather extremes.</p>
 
 <div class="paper-box paper-spectrum" markdown="1">
 <div class="paper-box-image"><figure class="paper-thumb"><img src="/assets/images/publications/wave-spectra.png" alt="Spectral wave activity trend decomposition"></figure></div>
@@ -67,5 +65,5 @@ Accepted for publication in *Climate Dynamics* (2026)
 
 <nav class="theme-pager" aria-label="Other research themes">
   <span></span>
-  <a href="{{ '/research/circulation-convection-coupling/' | relative_url }}">Next: Circulation–Convection Coupling →</a>
+  <a href="{{ '/research/circulation-convection-coupling/' | relative_url }}">Circulation–Convection Coupling →</a>
 </nav>
