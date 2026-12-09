@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "About"
-description: "Yuanrui Chen, also known as Chen Yuanrui, is a Ph.D. candidate in Atmospheric Science at Tsinghua University studying multiscale atmospheric dynamics, atmospheric waves, circulation–convection coupling, model biases, and predictability."
+description: "Yuanrui Chen, also known as Chen Yuanrui, is a Ph.D. candidate in Atmospheric Science at Tsinghua University studying circulation–convection coupling and atmospheric wave dynamics, model biases, weather extremes, and predictability."
 permalink: /
 image: /assets/images/intro-portrait.jpg
 ---
@@ -10,9 +10,7 @@ image: /assets/images/intro-portrait.jpg
 
 <div class="intro-panel" markdown="1">
 <div class="intro-copy" markdown="1">
-I am a Ph.D. candidate in Atmospheric Science at Tsinghua University, working with [Prof. Jonathon S. Wright](https://jonathonwright.github.io/). My research focuses on **multiscale atmospheric dynamics**—examining how atmospheric waves, moist convection, and large-scale circulation interact across scales to organize weather, climate variability, and extremes.
-
-Because these nonlinear interactions remain challenging to capture in theory and continue to drive persistent biases in numerical models, I combine observational diagnostics, dynamical theory, and numerical modeling across scales to untangle physical mechanisms and understand their implications for predictability.
+I am a Ph.D. candidate in Atmospheric Science at Tsinghua University, working with [Prof. Jonathon S. Wright](https://jonathonwright.github.io/). My research focuses on **circulation–convection coupling and atmospheric wave dynamics**—examining how atmospheric waves, moist convection, and large-scale circulation interact across scales, from synoptic Rossby wave packets and convectively coupled waves to the Madden–Julian Oscillation (MJO) and large-scale climate variability. Because these nonlinear interactions remain challenging to represent faithfully and continue to drive persistent biases in numerical models, I combine observational diagnostics, dynamical theory, and numerical modeling to untangle their physical mechanisms and implications for weather extremes and predictability.
 
 Outside academia, I enjoy discovering good food, traveling, and spending quiet time reading or watching films. 🙂
 </div>
