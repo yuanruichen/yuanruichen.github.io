@@ -20,14 +20,5 @@ Outside academia, I enjoy discovering good food, traveling, and spending quiet t
 </div>
 
 <div class="cv-shortcuts" aria-label="Curriculum Vitae">
-  <span class="cv-shortcuts__label">CV</span>
-  <div class="cv-shortcuts__actions">
-    <a class="shortcut-btn" href="{{ '/cv/' | relative_url }}">Curriculum Vitae →</a>
-    {%- if site.author.cv_en_pdf %}
-    <a class="shortcut-btn" href="{{ site.author.cv_en_pdf | relative_url }}" target="_blank" rel="noopener">CV (English · PDF) ↗</a>
-    {%- endif %}
-    {%- if site.author.cv_zh_pdf %}
-    <a class="shortcut-btn" href="{{ site.author.cv_zh_pdf | relative_url }}" target="_blank" rel="noopener">中文简历 (PDF) ↗</a>
-    {%- endif %}
-  </div>
+  <a class="shortcut-btn" href="{{ site.author.cv_pdf | relative_url }}" target="_blank" rel="noopener">Curriculum Vitae (PDF) ↗</a>
 </div>

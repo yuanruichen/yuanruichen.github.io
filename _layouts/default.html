@@ -80,7 +80,7 @@
             {% elsif item.url != '/' and page.url contains item.url %}
               {% assign is_active = true %}
             {% endif %}
-            <a href="{{ item.url | relative_url }}"{% if is_active %} class="is-active" aria-current="page"{% endif %}>{{ item.title }}</a>
+            <a href="{{ item.url | relative_url }}"{% if is_active %} class="is-active" aria-current="page"{% endif %}{% if item.url contains '.pdf' %} target="_blank" rel="noopener"{% endif %}>{{ item.title }}</a>
           {% endfor %}
         </nav>
       </div>
