@@ -4,7 +4,8 @@
 :root {
   --text: #263238;
   --muted: #5b6870;
-  --link: #1f5f82;
+  --link: #2458a6;
+  --link-hover: #173f7a;
   --line: #dfe7eb;
   --soft: #f5f8fa;
   --accent: #315f72;
@@ -29,10 +30,14 @@ body {
 a {
   color: var(--link);
   text-decoration: none;
+  transition: color .15s ease;
 }
 
 a:hover {
+  color: var(--link-hover);
   text-decoration: underline;
+  text-underline-offset: 2px;
+  text-decoration-thickness: 1px;
 }
 
 .site-header {
@@ -535,47 +540,6 @@ h3 {
 
 .publication-theme--lead {
   margin: 1rem 0 .75rem;
-}
-
-/* Homepage CV shortcuts. */
-.cv-shortcuts {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: .65rem 1rem;
-  margin-top: 1.75rem;
-  padding-top: 1.2rem;
-  border-top: 1px solid var(--line);
-}
-
-.cv-shortcuts__label {
-  font-size: .9rem;
-  font-weight: 600;
-  color: var(--text);
-}
-
-.cv-shortcuts__actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: .6rem;
-}
-
-.shortcut-btn {
-  display: inline-flex;
-  align-items: center;
-  padding: .38rem .85rem;
-  border: 1px solid var(--line);
-  border-radius: 5px;
-  background: #fff;
-  color: var(--link);
-  font-size: .92rem;
-  transition: border-color .16s ease, background-color .16s ease;
-}
-
-.shortcut-btn:hover {
-  text-decoration: none;
-  border-color: #b7c8cf;
-  background: var(--soft);
 }
 
 /* Research theme overview cards (horizontal rows with representative figures). */
