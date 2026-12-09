@@ -16,3 +16,86 @@ Outside academia, I enjoy discovering good food, traveling, and spending quiet t
 </div>
 <figure class="intro-photo"><img src="/assets/images/intro-portrait.jpg" alt="Portrait of Yuanrui Chen"></figure>
 </div>
+
+<span class="anchor" id="news"></span>
+
+# News
+
+<ul class="news-list">
+  <li class="news-item">
+    <span class="news-item__date">Nov 2026</span>
+    <span class="news-item__text">Our paper <em>A Generalized Wave Power Spectral Framework for Diagnosing Mid-latitude Atmospheric Wave Variability</em> was accepted by <em>Climate Dynamics</em>.</span>
+  </li>
+  <li class="news-item">
+    <span class="news-item__date">Oct 2026</span>
+    <span class="news-item__text">Gave an oral presentation at the APARC General Assembly in Pune, India.</span>
+  </li>
+  <li class="news-item">
+    <span class="news-item__date">Oct 2026</span>
+    <span class="news-item__text">Our paper <a href="https://doi.org/10.1175/JCLI-D-26-0062.1" target="_blank" rel="noopener"><em>Interactions Between the SPCZ and Convectively Coupled Equatorial Waves</em></a> is online in <em>Journal of Climate</em>.</span>
+  </li>
+  <li class="news-item">
+    <span class="news-item__date">Sep 2026</span>
+    <span class="news-item__text">Gave a talk at the Young Scientists’ Salon, National University of Defense Technology, Changsha, China.</span>
+  </li>
+  <li class="news-item">
+    <span class="news-item__date">Aug 2026</span>
+    <span class="news-item__text">Gave an oral presentation at the IBS Conference on Global Monsoon Systems in Busan, South Korea.</span>
+  </li>
+  <li class="news-item">
+    <span class="news-item__date">Apr 2026</span>
+    <span class="news-item__text">Presented at the 11th Youth Geoscience Forum in Guangzhou, China, and received the <a href="{{ '/news/youth-geoscience-forum-2026/' | relative_url }}">Outstanding Student Presentation Award</a>.</span>
+  </li>
+  <li class="news-item">
+    <span class="news-item__date">Dec 2025</span>
+    <span class="news-item__text">Selected for the Young Elite Scientists Cultivation Program (Ph.D.), China Association for Science and Technology (CAST).</span>
+  </li>
+  <li class="news-item">
+    <span class="news-item__date">Oct 2025</span>
+    <span class="news-item__text">Our paper <a href="https://doi.org/10.1002/qj.5069" target="_blank" rel="noopener"><em>On the Dynamics and Impacts of the Summertime Southern Hemisphere Dominant Wave Mode</em></a> is online in <em>Quarterly Journal of the Royal Meteorological Society</em>.</span>
+  </li>
+  <li class="news-item">
+    <span class="news-item__date">Jul 2025</span>
+    <span class="news-item__text">Gave an oral presentation at the IAMAS–IACS–IAPSO Joint Assembly (BACO-25) in Busan, South Korea.</span>
+  </li>
+  <li class="news-item">
+    <span class="news-item__date">May 2025</span>
+    <span class="news-item__text">Our paper <a href="https://doi.org/10.1029/2024JD043232" target="_blank" rel="noopener"><em>Recurrent Synoptic Waves Instigated Severe Marine Heatwave in the Southwest Pacific</em></a> is online in <em>Journal of Geophysical Research: Atmospheres</em>.</span>
+  </li>
+  <li class="news-item">
+    <span class="news-item__date">May 2025</span>
+    <span class="news-item__text">Presented at the Peking–Tsinghua Graduate Forum on Earth Sciences in Beijing, China, and received First Prize.</span>
+  </li>
+  <li class="news-item">
+    <span class="news-item__date">Mar 2025</span>
+    <span class="news-item__text">Gave an oral presentation at the 8th WMO International Workshop on Monsoons in Pune, India.</span>
+  </li>
+  <li class="news-item">
+    <span class="news-item__date">Dec 2024</span>
+    <span class="news-item__text">Our paper <a href="https://doi.org/10.1175/JCLI-D-23-0638.1" target="_blank" rel="noopener"><em>A Coupled Quadrupole Mode in the South Pacific</em></a> is online in <em>Journal of Climate</em>.</span>
+  </li>
+  <li class="news-item">
+    <span class="news-item__date">Nov 2024</span>
+    <span class="news-item__text">Awarded the China National Scholarship (Graduate).</span>
+  </li>
+  <li class="news-item">
+    <span class="news-item__date">Oct 2024</span>
+    <span class="news-item__text">Presented at the <a href="https://jonathonwright.github.io/news/announcement_1/" target="_blank" rel="noopener">International Commission on Dynamical Meteorology (ICDM) Workshop</a> in Nanjing, China, and received the <a href="https://jonathonwright.github.io/news/announcement_1/" target="_blank" rel="noopener">Best Student Oral Presentation Award</a>.</span>
+  </li>
+  <li class="news-item">
+    <span class="news-item__date">Aug 2024</span>
+    <span class="news-item__text">Our paper <a href="https://doi.org/10.1029/2024MS004334" target="_blank" rel="noopener"><em>Wave-convection interactions amplify convective parameterization biases in the South Pacific Convergence Zone</em></a> is online in <em>Journal of Advances in Modeling Earth Systems</em>.</span>
+  </li>
+  <li class="news-item">
+    <span class="news-item__date">May 2024</span>
+    <span class="news-item__text">Gave oral presentations at the 9th Youth Geoscience Forum (Xiamen) and the Tsinghua–Peking University Youth Forum on Global Change (Beijing).</span>
+  </li>
+  <li class="news-item">
+    <span class="news-item__date">Apr 2024</span>
+    <span class="news-item__text">Presented a poster at the EGU General Assembly in Vienna, Austria.</span>
+  </li>
+  <li class="news-item">
+    <span class="news-item__date">Mar 2024</span>
+    <span class="news-item__text">Presented a poster at the US CLIVAR Workshop on Blocking and Extreme Weather in a Changing Climate in Boulder, CO, USA.</span>
+  </li>
+</ul>
