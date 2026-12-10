@@ -13,7 +13,7 @@ permalink: /publications/
 
 <ol class="pub-list">
   <li class="pub-item">
-    <div class="pub-item__title">Mid-Latitude Wave Activity in Wavenumber-Frequency Space: Climatology, Trends, and CGT5-like Circulation Changes</div>
+    <div class="pub-item__title">A Generalized Wave Power Spectral Framework for Diagnosing Mid-latitude Atmospheric Wave Variability</div>
     <div class="pub-item__authors"><strong>Yuanrui Chen</strong>, Wenhao Dong, and Jonathon S. Wright</div>
     <div class="pub-item__venue">Accepted for publication in <em>Climate Dynamics</em> (2026) · <span class="pub-meta-muted">DOI forthcoming</span></div>
   </li>

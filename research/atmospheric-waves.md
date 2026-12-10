@@ -15,7 +15,7 @@ permalink: /research/atmospheric-waves/
 <div class="paper-box-image"><figure class="paper-thumb"><img src="/assets/images/publications/wave-spectra.png" alt="Spectral wave activity trend decomposition"></figure></div>
 <div class="paper-box-text" markdown="1">
 
-### Mid-Latitude Wave Activity in Wavenumber-Frequency Space: Climatology, Trends, and CGT5-like Circulation Changes
+### A Generalized Wave Power Spectral Framework for Diagnosing Mid-latitude Atmospheric Wave Variability
 
 **Yuanrui Chen**, Wenhao Dong, and Jonathon S. Wright  
 Accepted for publication in *Climate Dynamics* (2026)
