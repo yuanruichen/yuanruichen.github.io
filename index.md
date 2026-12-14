@@ -22,6 +22,10 @@ Outside academia, I enjoy discovering good food, traveling, and spending quiet t
 # News
 
 <ul class="news-list">
+  <li class="news-item news-item--pinned">
+    <span class="news-item__date">Job Market</span>
+    <span class="news-item__text">I expect to graduate in June 2027 and am seeking postdoctoral opportunities in atmospheric dynamics, circulation–convection coupling, and weather/climate predictability. Please feel free to <a href="mailto:{{ site.author.email }}">get in touch</a>.</span>
+  </li>
   <li class="news-item">
     <span class="news-item__date">Nov 2026</span>
     <span class="news-item__text">Our paper <em>A Generalized Wave Power Spectral Framework for Diagnosing Mid-latitude Atmospheric Wave Variability</em> was accepted by <em>Climate Dynamics</em>.</span>
